@@ -1,6 +1,7 @@
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.SceneManagement;
-using UnityEngine.UI;
+using TMPro;
 
 public class GameManager : MonoBehaviour
 {
@@ -10,7 +11,7 @@ public class GameManager : MonoBehaviour
     [SerializeField] GameObject gameClearUI;
 
     [Header("破壊したアイテム数の表示（TextまたはTMP_Text）")]
-    [SerializeField] Text itemCountDisplay;
+    [SerializeField] TMP_Text itemCountDisplay;
 
     [Header("壊すアイテムの数")]
     [SerializeField] int itemCountToSpawn = 5;
@@ -116,7 +117,14 @@ public class GameManager : MonoBehaviour
     {
         if (itemCountDisplay != null)
         {
-            itemCountDisplay.text = $"破壊: {brokenItems}/{requiredItems}";
+            if(brokenItems >= requiredItems)
+            {
+                itemCountDisplay.text = "CLEAR";
+            }
+            else
+            {
+                itemCountDisplay.text = $"Targets: {brokenItems} / {requiredItems}";
+            }
         }
     }
 
@@ -132,6 +140,14 @@ public class GameManager : MonoBehaviour
         {
             gameClearUI.SetActive(true);
         }
+
+        if(itemCountDisplay != null)
+        {
+            itemCountDisplay.gameObject.SetActive(false);
+        }
+
+        Cursor.visible = true;
+        Cursor.lockState = CursorLockMode.None;
 
         // ゲームの時間を止める（オプション）
         Time.timeScale = 0f;

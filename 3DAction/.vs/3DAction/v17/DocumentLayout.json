@@ -1,26 +1,26 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\ktc\\Desktop\\\u65B0\u3057\u3044\u30D5\u30A9\u30EB\u30C0\u30FC\\3DAction\\",
+  "WorkspaceRootPath": "C:\\Users\\ktc\\Documents\\26a32a0001\\3DAction\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{8B41974B-1A7C-9D81-7AAA-B517040600BF}|Assembly-CSharp.csproj|c:\\users\\ktc\\desktop\\\u65B0\u3057\u3044\u30D5\u30A9\u30EB\u30C0\u30FC\\3daction\\assets\\scripts\\breakableitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8B41974B-1A7C-9D81-7AAA-B517040600BF}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\breakableitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8B41974B-1A7C-9D81-7AAA-B517040600BF}|Assembly-CSharp.csproj|C:\\Users\\ktc\\Documents\\26a32a0001\\3DAction\\assets\\scripts\\tpsballcamera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B41974B-1A7C-9D81-7AAA-B517040600BF}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\tpsballcamera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8B41974B-1A7C-9D81-7AAA-B517040600BF}|Assembly-CSharp.csproj|c:\\users\\ktc\\desktop\\\u65B0\u3057\u3044\u30D5\u30A9\u30EB\u30C0\u30FC\\3daction\\assets\\scripts\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8B41974B-1A7C-9D81-7AAA-B517040600BF}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8B41974B-1A7C-9D81-7AAA-B517040600BF}|Assembly-CSharp.csproj|C:\\Users\\ktc\\Desktop\\\u65B0\u3057\u3044\u30D5\u30A9\u30EB\u30C0\u30FC\\3DAction\\assets\\scripts\\billboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8B41974B-1A7C-9D81-7AAA-B517040600BF}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\billboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8B41974B-1A7C-9D81-7AAA-B517040600BF}|Assembly-CSharp.csproj|C:\\Users\\ktc\\Desktop\\\u65B0\u3057\u3044\u30D5\u30A9\u30EB\u30C0\u30FC\\3DAction\\assets\\scripts\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{8B41974B-1A7C-9D81-7AAA-B517040600BF}|Assembly-CSharp.csproj|C:\\Users\\ktc\\Documents\\26a32a0001\\3DAction\\assets\\scripts\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{8B41974B-1A7C-9D81-7AAA-B517040600BF}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8B41974B-1A7C-9D81-7AAA-B517040600BF}|Assembly-CSharp.csproj|C:\\Users\\ktc\\Desktop\\\u65B0\u3057\u3044\u30D5\u30A9\u30EB\u30C0\u30FC\\3DAction\\assets\\scripts\\tpsballcamera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8B41974B-1A7C-9D81-7AAA-B517040600BF}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\tpsballcamera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8B41974B-1A7C-9D81-7AAA-B517040600BF}|Assembly-CSharp.csproj|c:\\users\\ktc\\documents\\26a32a0001\\3daction\\assets\\scripts\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B41974B-1A7C-9D81-7AAA-B517040600BF}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B41974B-1A7C-9D81-7AAA-B517040600BF}|Assembly-CSharp.csproj|C:\\Users\\ktc\\Documents\\26a32a0001\\3DAction\\assets\\scripts\\breakableitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B41974B-1A7C-9D81-7AAA-B517040600BF}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\breakableitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B41974B-1A7C-9D81-7AAA-B517040600BF}|Assembly-CSharp.csproj|C:\\Users\\ktc\\Documents\\26a32a0001\\3DAction\\assets\\scripts\\billboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B41974B-1A7C-9D81-7AAA-B517040600BF}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\billboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -30,41 +30,41 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "GameManager.cs",
-              "DocumentMoniker": "C:\\Users\\ktc\\Desktop\\\u65B0\u3057\u3044\u30D5\u30A9\u30EB\u30C0\u30FC\\3DAction\\Assets\\Scripts\\GameManager.cs",
+              "DocumentMoniker": "C:\\Users\\ktc\\Documents\\26a32a0001\\3DAction\\Assets\\Scripts\\GameManager.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\GameManager.cs",
-              "ToolTip": "C:\\Users\\ktc\\Desktop\\\u65B0\u3057\u3044\u30D5\u30A9\u30EB\u30C0\u30FC\\3DAction\\Assets\\Scripts\\GameManager.cs",
+              "ToolTip": "C:\\Users\\ktc\\Documents\\26a32a0001\\3DAction\\Assets\\Scripts\\GameManager.cs",
               "RelativeToolTip": "Assets\\Scripts\\GameManager.cs",
-              "ViewState": "AgIAAHEAAAAAAAAAAAAgwJ0AAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAIEAAAAAAAAAAAAowJEAAAA4AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-30T08:21:35.819Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
               "Title": "BreakableItem.cs",
-              "DocumentMoniker": "C:\\Users\\ktc\\Desktop\\\u65B0\u3057\u3044\u30D5\u30A9\u30EB\u30C0\u30FC\\3DAction\\Assets\\Scripts\\BreakableItem.cs",
+              "DocumentMoniker": "C:\\Users\\ktc\\Documents\\26a32a0001\\3DAction\\Assets\\Scripts\\BreakableItem.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\BreakableItem.cs",
-              "ToolTip": "C:\\Users\\ktc\\Desktop\\\u65B0\u3057\u3044\u30D5\u30A9\u30EB\u30C0\u30FC\\3DAction\\Assets\\Scripts\\BreakableItem.cs",
+              "ToolTip": "C:\\Users\\ktc\\Documents\\26a32a0001\\3DAction\\Assets\\Scripts\\BreakableItem.cs",
               "RelativeToolTip": "Assets\\Scripts\\BreakableItem.cs",
-              "ViewState": "AgIAAD0AAAAAAAAAAAAgwEAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-30T08:20:22.946Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 4,
               "Title": "Billboard.cs",
-              "DocumentMoniker": "C:\\Users\\ktc\\Desktop\\\u65B0\u3057\u3044\u30D5\u30A9\u30EB\u30C0\u30FC\\3DAction\\Assets\\Scripts\\Billboard.cs",
+              "DocumentMoniker": "C:\\Users\\ktc\\Documents\\26a32a0001\\3DAction\\Assets\\Scripts\\Billboard.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\Billboard.cs",
-              "ToolTip": "C:\\Users\\ktc\\Desktop\\\u65B0\u3057\u3044\u30D5\u30A9\u30EB\u30C0\u30FC\\3DAction\\Assets\\Scripts\\Billboard.cs",
+              "ToolTip": "C:\\Users\\ktc\\Documents\\26a32a0001\\3DAction\\Assets\\Scripts\\Billboard.cs",
               "RelativeToolTip": "Assets\\Scripts\\Billboard.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA5AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -72,27 +72,29 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 0,
               "Title": "TpsBallCamera.cs",
-              "DocumentMoniker": "C:\\Users\\ktc\\Desktop\\\u65B0\u3057\u3044\u30D5\u30A9\u30EB\u30C0\u30FC\\3DAction\\Assets\\Scripts\\TpsBallCamera.cs",
+              "DocumentMoniker": "C:\\Users\\ktc\\Documents\\26a32a0001\\3DAction\\Assets\\Scripts\\TpsBallCamera.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\TpsBallCamera.cs",
-              "ToolTip": "C:\\Users\\ktc\\Desktop\\\u65B0\u3057\u3044\u30D5\u30A9\u30EB\u30C0\u30FC\\3DAction\\Assets\\Scripts\\TpsBallCamera.cs",
+              "ToolTip": "C:\\Users\\ktc\\Documents\\26a32a0001\\3DAction\\Assets\\Scripts\\TpsBallCamera.cs",
               "RelativeToolTip": "Assets\\Scripts\\TpsBallCamera.cs",
-              "ViewState": "AgIAAEMAAAAAAAAAAAAUwA4AAAArAAAAAAAAAA==",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAgwGAAAAAbAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-31T07:17:07.197Z"
+              "WhenOpened": "2026-10-31T07:17:07.197Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 1,
               "Title": "Player.cs",
-              "DocumentMoniker": "C:\\Users\\ktc\\Desktop\\\u65B0\u3057\u3044\u30D5\u30A9\u30EB\u30C0\u30FC\\3DAction\\Assets\\Scripts\\Player.cs",
+              "DocumentMoniker": "C:\\Users\\ktc\\Documents\\26a32a0001\\3DAction\\Assets\\Scripts\\Player.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\Player.cs",
-              "ToolTip": "C:\\Users\\ktc\\Desktop\\\u65B0\u3057\u3044\u30D5\u30A9\u30EB\u30C0\u30FC\\3DAction\\Assets\\Scripts\\Player.cs",
+              "ToolTip": "C:\\Users\\ktc\\Documents\\26a32a0001\\3DAction\\Assets\\Scripts\\Player.cs",
               "RelativeToolTip": "Assets\\Scripts\\Player.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF0AAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAALEAAAAAAAAAAAAgwNEAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-31T06:34:41.829Z"
+              "WhenOpened": "2026-10-31T06:34:41.829Z",
+              "EditorCaption": ""
             }
           ]
         }
